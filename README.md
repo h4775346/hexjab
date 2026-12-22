@@ -1,3 +1,3 @@
-# HexJab
+# Hexjab
 
-Support and privacy pages for HexJab, a rhythm boxing game for Apple Vision Pro.
+Support and privacy pages for Hexjab, a rhythm boxing game for Apple Vision Pro.
